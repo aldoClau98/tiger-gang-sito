@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aldoclau98.github.io/tiger-gang-sito/sitemap.xml
